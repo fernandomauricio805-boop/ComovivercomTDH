@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Contato — Como viver com TDH</title>
+  <meta name="description" content="Contacte-nos — Como viver com TDH">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <nav class="site-nav"><div class="nav-inner"><a class="brand" href="index.html"><img src="assets/logo.svg" alt="logo"></a></div></nav>
+
+  <main style="max-width:900px;margin:36px auto;padding:0 18px 60px">
+    <article class="card">
+      <h1>Contato</h1>
+      <p>Envia-nos uma mensagem — agradecemos sugestões, histórias e colaborações.</p>
+
+      <form class="card-form" action="https://formsubmit.co/fernandomauricio805@gmail.com" method="POST">
+        <input type="hidden" name="_honey" value="">
+        <input type="hidden" name="_subject" value="Mensagem do site Como viver com TDH">
+        <input type="hidden" name="_next" value="https://fernandomauricio805-boop.github.io/viver-com-tdh/">
+        <input type="hidden" name="_captcha" value="false">
+
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+
+        <button class="cta" type="submit">Enviar mensagem</button>
+      </form>
+    </article>
+  </main>
+
+  <footer style="text-align:center;padding:18px;color:var(--muted)"><p>© <span id="year"></span> Como viver com TDH</p></footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
